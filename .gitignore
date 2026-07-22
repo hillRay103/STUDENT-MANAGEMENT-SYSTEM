@@ -1,0 +1,24 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.pdb
+*.ilk
+*.log
+
+# IDE / editor files
+.vs/
+*.VC.db
+*.VC.opendb
+*.user
+*.suo
+
+# Temporary files
+*.tmp
+*~
+*.swp
+
+# macOS files
+.DS_Store
